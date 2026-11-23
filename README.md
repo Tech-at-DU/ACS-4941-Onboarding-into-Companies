@@ -68,7 +68,7 @@ All sessions are Monday and Wednesday, 10:00 AM – 12:45 PM. Every session open
 | 5 | [9](Lessons/Lesson9.md) | Mon 11/16 | AI-assisted coding interviews & interview integrity | Challenge 5 (live, in class) |
 | 5 | [10](Lessons/Lesson10.md) | Wed 11/18 | System design fundamentals, including an AI-powered feature | Challenge 5 debrief |
 | — | — | 11/23  | Review Take home challenges | — |
-| 6 | — | 11/23 & 11/25 | **No class — Thanksgiving break** | — |
+| 6 | — | 11/25 | **No class — Thanksgiving break** | — |
 | 7 | [11](Lessons/Lesson11.md) | Mon 11/30 | Behavioral interviews, remote communication & hiring committee simulation | — |
 | 7 | [12](Lessons/Lesson12.md) | Wed 12/2 | Full mock interview loop (graded) | — |
 | 8 | [13](Lessons/Lesson13.md) | Mon 12/7 | Offers, negotiation & work authorization | — |

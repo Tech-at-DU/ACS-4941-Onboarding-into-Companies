@@ -67,12 +67,13 @@ All sessions are Monday and Wednesday, 10:00 AM – 12:45 PM. Every session open
 | 4 | [8](Lessons/Lesson8.md) | Wed 11/11 | Technical interviews II: take-homes, debugging & reviewing AI-written code | Challenge 4 debrief |
 | 5 | [9](Lessons/Lesson9.md) | Mon 11/16 | AI-assisted coding interviews & interview integrity | Challenge 5 (live, in class) |
 | 5 | [10](Lessons/Lesson10.md) | Wed 11/18 | System design fundamentals, including an AI-powered feature | Challenge 5 debrief |
-| — | — | 11/23 & 11/25 | **No class — Thanksgiving break** | — |
-| 6 | [11](Lessons/Lesson11.md) | Mon 11/30 | Behavioral interviews, remote communication & hiring committee simulation | — |
-| 6 | [12](Lessons/Lesson12.md) | Wed 12/2 | Full mock interview loop (graded) | — |
-| 7 | [13](Lessons/Lesson13.md) | Mon 12/7 | Offers, negotiation & work authorization | — |
-| 7 | [14](Lessons/Lesson14.md) | Wed 12/9 | Onboarding into a company, demo day & wrap-up | — |
-| 7 | — | Fri 12/11 | Term ends — all late work and make-up work due by 11:59 PM | — |
+| — | — | 11/23  | Review Take home challenges | — |
+| 6 | — | 11/23 & 11/25 | **No class — Thanksgiving break** | — |
+| 7 | [11](Lessons/Lesson11.md) | Mon 11/30 | Behavioral interviews, remote communication & hiring committee simulation | — |
+| 7 | [12](Lessons/Lesson12.md) | Wed 12/2 | Full mock interview loop (graded) | — |
+| 8 | [13](Lessons/Lesson13.md) | Mon 12/7 | Offers, negotiation & work authorization | — |
+| 8 | [14](Lessons/Lesson14.md) | Wed 12/9 | Onboarding into a company, demo day & wrap-up | — |
+| 9 | — | Fri 12/11 | Term ends — all late work and make-up work due by 11:59 PM | — |
 
 > **Instructor note:** confirm the Thanksgiving break dates against the official academic calendar before the term starts.
 

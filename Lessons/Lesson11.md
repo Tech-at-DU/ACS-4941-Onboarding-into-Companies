@@ -1,6 +1,6 @@
 # Lesson 11: System Design Walkthroughs, Behavioral Depth & Hiring Committee Simulation
 
-**Week 6 · Monday, November 30, 2026 · 10:00 AM – 12:45 PM**
+**Week 7 · Monday, November 30, 2026 · 10:00 AM – 12:45 PM**
 
 ## Minute-by-Minute
 
@@ -75,7 +75,7 @@ Classmates give a thumbs up/sideways/down on each answer and one word of feedbac
 
 ## Hiring Committee Simulation (45 min)
 
-**Setup (instructor prep):** the instructor prepares 5 candidate packets for one junior developer role with 2 openings: the 3 students' packets plus 2 fictional packets created by the instructor (one strong on paper but with an AI-generated project the candidate couldn't explain in their interview notes; one with a modest resume but a strong deployed project and thoughtful `DECISIONS.md`). Each packet contains: resume, live project URL, `DECISIONS.md`, and interview notes or one recorded behavioral answer. Students review all packets including their own.
+**Setup (instructor prep):** the instructor prepares 5 candidate packets for one junior developer role with 2 openings: the 3 students' packets plus 2 fictional packets created by the instructor ([packets and key](../Instructor/Lesson11_Hiring_Committee_Packets.md): one strong on paper but with an AI-generated project the candidate couldn't explain in their interview notes; one with a modest resume but a strong deployed project and thoughtful `DECISIONS.md`). Each packet contains: resume, live project URL, `DECISIONS.md`, and interview notes or one recorded behavioral answer. Students review all packets including their own.
 
 1. **Individual review (15 min):** score each packet 1–4 on: evidence of skill, communication, judgment, and fit for the role. Write one sentence per packet: "Hire because…" or "No hire because…"
 1. **Committee discussion (20 min):** discuss each packet, starting with the fictional ones. Agree on the 2 hires. The instructor plays the hiring manager and pushes back: "What evidence do we actually have that this person can do the job?"

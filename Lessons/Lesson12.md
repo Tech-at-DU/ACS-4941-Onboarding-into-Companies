@@ -31,7 +31,7 @@ What I did · What I'll do · Where I'm stuck. Confirm the loop order and that e
 
 ## Full Mock Loops (3 × 45 min)
 
-Each student completes a 45-minute loop with the instructor (and an alum or guest interviewer when available), tailored to the job description they brought. See the [Mock Interview Loop assignment](../Assignments/Mock_Interview_Loop.md).
+Each student completes a 45-minute loop with the instructor (and an alum or guest interviewer when available), tailored to one of the [Mock Loop Job Descriptions](../Resources/Mock_Loop_Job_Descriptions.md). Your instructor will tell you which company you're interviewing with. Read its job description and prepare as you would for a real interview. See the [Mock Interview Loop assignment](../Assignments/Mock_Interview_Loop.md).
 
 | Segment | Time | Format |
 | --- | --- | --- |
@@ -45,7 +45,8 @@ Each student completes a 45-minute loop with the instructor (and an alum or gues
 
 **While you're not interviewing:**
 
-- Work on your [30-60-90 Day Onboarding Plan](../Assignments/Onboarding_Plan.md) (due Session 14)
+- Work on your [30-60-90 Day Onboarding Plan](../Assignments/Onboarding_Plan.md) (due Session 14) using the step-by-step [30-60-90 Plan Workbook](../Resources/Onboarding_Plan_Workbook.md)
+- Don't discuss interview questions with classmates who haven't interviewed yet
 - Prepare your research for Session 13's negotiation role-play (see [Negotiation assignment, Part 1](../Assignments/Negotiation.md#part-1-research-bring-to-session-13))
 - Send follow-ups and log pipeline activity
 

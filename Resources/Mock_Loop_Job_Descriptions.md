@@ -1,6 +1,6 @@
 # Mock Loop Job Descriptions
 
-These are the two job descriptions for the [Session 12 full mock loop](../Lessons/Lesson12.md). Your instructor will tell you which company you're interviewing with.
+These are the four job descriptions for the [Session 12 full mock loop](../Lessons/Lesson12.md). Your instructor will tell you which company you're interviewing with.
 
 Yes, the companies are ridiculous. Everyone knows this is practice. The interview is still run and scored like a real one, so prepare the way you would for a real company:
 
@@ -104,3 +104,98 @@ You'll join the Checkout team, which owns everything between "Add to cart" and t
 **Interview process**
 
 A 45-minute loop: intro, a deep-dive on a project of yours, a **live debugging session** (plain editor, no AI), behavioral questions, and time for your questions.
+
+---
+
+## Spookstay
+
+**"Vacation rentals in certified haunted houses. Ghosts included at no extra charge."**
+
+### About us
+
+Spookstay lists 900 haunted houses, castles and one extremely haunted lighthouse. Guests book a stay; resident ghosts provide the "ambiance."
+
+- About 25 engineers, hybrid
+- Stack: Python (Flask), PostgreSQL, React
+- Motto: "Every booking honored. Every door creaks."
+
+### The role: Junior Software Engineer, Bookings
+
+You'll join the Bookings team, which makes sure two families never show up to the same haunted house on the same night. (The ghosts can only scare one family at a time.)
+
+**What you'll do**
+
+- Build and maintain the booking and availability API
+- Review pull requests from teammates, including code written with AI assistants
+- Write tests for date logic, which is scarier than any ghost
+- Work with the Guest Experience team to fix booking problems reported by guests
+
+**What we're looking for**
+
+- Comfortable reading and writing Python or JavaScript
+- Experience building or using REST APIs
+- You can give clear, kind, specific code review feedback, and take it
+- Basic understanding of web security (you've heard of SQL injection and know why passwords aren't logged)
+- You use AI tools thoughtfully and review AI-written code as carefully as your own
+
+**Nice to have**
+
+- Experience with dates, calendars or scheduling
+- Experience with authentication
+
+**Perks**
+
+- One free haunted weekend per year
+- A company candle allowance
+- Ghost-proof noise-cancelling headphones
+
+**Interview process**
+
+A 45-minute loop: intro, a deep-dive on a project of yours, a **live code review** of a pull request (no AI), behavioral questions, and time for your questions.
+
+---
+
+## Spelunkr
+
+**"Turn-by-turn navigation for dungeon crawlers."**
+
+### About us
+
+Spelunkr is the number one navigation app for adventurers. 2 million monthly users rely on us to find the treasure room and, more importantly, the way back out.
+
+- About 40 engineers, fully remote
+- Stack: TypeScript, Node.js, PostgreSQL, React Native
+- Motto: "No adventurer left behind. Recalculating…"
+
+### The role: Junior Software Engineer, Routing
+
+You'll join the Routing team, which turns messy adventurer movement logs into clean directions and makes sure "the way back out" is always correct.
+
+**What you'll do**
+
+- Build and improve the services that calculate and simplify routes
+- Write clean, well-tested code for logic where one mistake strands an adventurer in a mimic's lair
+- Work with the Mobile team to ship features to our app
+- Explain your technical decisions clearly in design docs and code reviews
+
+**What we're looking for**
+
+- Comfortable writing JavaScript/TypeScript or Python
+- Solid grasp of basic data structures (lists, stacks, queues, hash maps) and when to use each
+- You think out loud and ask good questions before you code
+- You use AI tools thoughtfully and can solve problems without them
+
+**Nice to have**
+
+- Experience with maps, graphs or routing
+- Experience with mobile apps
+
+**Perks**
+
+- A company-issued enchanted lantern
+- A learning budget (books, courses and potions)
+- Quarterly team quests
+
+**Interview process**
+
+A 45-minute loop: intro, a deep-dive on a project of yours, a **live coding problem** (plain editor, no AI), behavioral questions, and time for your questions.

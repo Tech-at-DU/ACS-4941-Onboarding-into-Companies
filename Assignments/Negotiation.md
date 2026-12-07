@@ -16,14 +16,15 @@ For one real job posting you're interested in, write down:
 
 ## Part 2: Live negotiation role-play (in class)
 
-The instructor plays a recruiter making you an offer. You'll get one of these scenarios (assigned at random):
+You'll be assigned one of the [Mock Offer Letters](../Resources/Mock_Offer_Letters.md) at random. You'll mark it up in class, then negotiate it with the instructor, who plays the recruiter:
 
-1. **Standard offer** — salary below your target, everything else fine
-2. **Startup offer** — lower salary, stock options, short deadline
-3. **Contract-to-hire** — hourly 1099 contract with vague conversion terms
-4. **Fixed salary** — the recruiter says base salary can't change
+- **Startup offer** (Spookstay) — lower salary, stock options, short deadline
+- **Contract-to-hire** (Moonbase Mercantile) — hourly 1099 contract with vague conversion terms
+- **Fixed salary** (Spelunkr) — the recruiter says base salary can't change
 
-Then practice with a classmate playing the recruiter, using an AI tool to generate a new scenario for each other.
+The **standard offer** (Hoardly), with a salary near the bottom of the range, is used for the class demo.
+
+After the role-plays, you'll draft a counteroffer email to keep for your real job search. The email isn't graded.
 
 ## Part 3: Verbal assessment
 
@@ -36,3 +37,16 @@ Answer questions from Section 7 of the [Salary Negotiation Guide](../Resources/S
 | Research complete with sourced numbers | 25 |
 | Role-play: thanked, asked for time, made a reasoned ask, didn't accept on the spot | 40 |
 | Verbal assessment: 70% or more correct | 35 |
+
+## Optional: practice with a classmate
+
+Not graded, but the more times you say your ask out loud, the easier it gets. Ask an AI tool to generate a scenario for your partner, then play the recruiter for each other:
+
+```text
+Create a realistic job offer scenario for a junior developer to practice
+negotiating. Include the company type, base salary, one unusual element
+(like equity, contract terms, or an RTO requirement), and one surprise the
+recruiter will reveal partway through. Don't include advice.
+```
+
+Use the scripts from [Section 5 of the guide](../Resources/Salary_Negotiation_Guide.md#5-how-to-negotiate).

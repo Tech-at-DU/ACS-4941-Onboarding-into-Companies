@@ -7,13 +7,13 @@
 | **Elapsed** | **Time** | **Activity** |
 | --- | --- | --- |
 | 0:00 | 0:10 | Standup |
-| 0:10 | 0:20 | Salary numbers clinic |
-| 0:30 | 0:25 | Offer letter teardown & contract math |
-| 0:55 | 0:10 | Work authorization essentials |
-| 1:05 | 0:10 | Negotiation demo: weak vs. strong |
-| 1:15 | 0:10 | BREAK |
-| 1:25 | 0:45 | Live negotiation role-plays with the instructor |
-| 2:10 | 0:15 | Write your counteroffer email |
+| 0:10 | 0:30 | Salary research sprint & clinic |
+| 0:40 | 0:20 | Offer letter teardown & contract math |
+| 1:00 | 0:10 | Work authorization essentials |
+| 1:10 | 0:10 | Negotiation demo: weak vs. strong |
+| 1:20 | 0:10 | BREAK |
+| 1:30 | 0:45 | Live negotiation role-plays with the instructor |
+| 2:15 | 0:10 | Write your counteroffer email |
 | 2:25 | 0:15 | Verbal assessment |
 | 2:40 | 0:05 | Wrap up |
 | TOTAL | 2:45 | |
@@ -34,33 +34,44 @@ Your first salary is the base every future raise and offer builds on. Most emplo
 
 What I did · What I'll do · Where I'm stuck. Mock loop reflections due.
 
-## Salary Numbers Clinic (20 min)
+## Salary Research Sprint & Clinic (30 min)
 
-Bring your research from [Part 1 of the Negotiation assignment](../Assignments/Negotiation.md#part-1-research-bring-to-session-13). If anything in it is unclear, [Sections 1–2 of the Salary Negotiation Guide](../Resources/Salary_Negotiation_Guide.md#1-know-your-numbers-before-the-first-call) cover it.
+**Research sprint (15 min).** Complete [Part 1 of the Negotiation assignment](../Assignments/Negotiation.md#part-1-research-bring-to-session-13) now. If you already finished it, use this time to add a stronger source or research a second posting.
 
-**Test your numbers (12 min, about 4 minutes each).** Share your job posting and your walk-away, target, and anchor. Classmates ask:
+1. **Pick one real job posting (2 min).** Use one from your tracker, ideally with a posted salary range.
+1. **Find two salary sources (6 min).** Good options are the posted range, similar postings with ranges, Levels.fyi, and Glassdoor. Match the role, level, and location, and save the links.
+1. **Write your three numbers (4 min):**
+
+   | Number | How to set it | Yours | Sources |
+   | --- | --- | --- | --- |
+   | **Walk-away** | The lowest you'd accept: your yearly expenses plus taxes, checked against the low end of your sources | | |
+   | **Target** | A fair number, near the middle of your sources for your level | | |
+   | **Anchor** | Near the top of the range, with a reason you can say out loud | | |
+
+1. **Write three questions about the full package (3 min)**, such as equity, benefits, or RTO (return to office). Add your work authorization questions if they apply to you.
+
+The same two sources can support all three numbers. If you use an AI tool, check its figures against a real source, because they're often outdated or invented. For more help, see [Section 1 of the Salary Negotiation Guide](../Resources/Salary_Negotiation_Guide.md#1-know-your-numbers-before-the-first-call).
+
+**Test your numbers (9 min, about 3 minutes each).** Share your posting, target, and anchor. Your walk-away can stay private. Classmates ask:
 
 - Where did that number come from? Does the source match this role, level, and location?
-- Could you say your anchor out loud to a recruiter and give a reason for it?
-- Is your walk-away based on your real expenses? (You don't have to share the details.)
+- What reason would you give a recruiter for your anchor?
 
-If a number came from an AI tool, check it against a real source now. AI tools often give outdated or invented salary figures.
-
-**Answer the early salary question (8 min).** Recruiters and AI screens often ask in the first call. Go around twice, answering out loud:
+**Answer the early salary question (6 min).** Recruiters and AI screens often ask in the first call. Using your new numbers and the scripts in [Section 2 of the guide](../Resources/Salary_Negotiation_Guide.md#2-handling-the-salary-question-early), each student answers both out loud:
 
 1. "What are your salary expectations?" (a range is posted)
 1. "I need a number to move you forward." (no range is posted)
 
-## Offer Letter Teardown & Contract Math (25 min)
+## Offer Letter Teardown & Contract Math (20 min)
 
-**Teardown (15 min).** You'll be assigned one of the [Mock Offer Letters](../Resources/Mock_Offer_Letters.md). It's the offer you'll negotiate after the break.
+**Teardown (12 min).** You'll be assigned one of the [Mock Offer Letters](../Resources/Mock_Offer_Letters.md). It's the offer you'll negotiate after the break.
 
-1. **Mark it up (8 min):** follow the steps at the top of the letters page. What's good, what's risky or vague, and what's missing?
-1. **Share (7 min):** tell the class the riskiest line in your letter and the question you'd ask about it.
+1. **Mark it up (7 min):** follow the steps at the top of the letters page. What's good, what's risky or vague, and what's missing?
+1. **Share (5 min):** tell the class the riskiest line in your letter and the question you'd ask about it.
 
 Terms to know, all explained in [Section 3 of the guide](../Resources/Salary_Negotiation_Guide.md#3-evaluating-an-offer-the-full-package): stock options, RSUs (restricted stock units), vesting, the 1-year cliff, RTO (return to office), and runway (how many months of money a startup has left).
 
-**Contract math (10 min).** Which pays more: a $105,000 salary, or $55/hour on a 1099 contract? Vote first, then work it out together:
+**Contract math (8 min).** Which pays more: a $105,000 salary, or $55/hour on a 1099 contract? Vote first, then work it out together:
 
 1. Convert the hourly rate to a yearly figure (hourly × 2,080).
 1. Subtract what the contract doesn't cover: extra payroll tax, unpaid time off, health insurance, and a retirement match.
@@ -80,7 +91,7 @@ The key terms, with details in [Section 6 of the guide](../Resources/Salary_Nego
 
 **What to ask employers:** "Does the company sponsor visas for this role?" Ask early, ideally in the first screen. Confirm your own situation with the international student office, because rules change.
 
-**Instructor note:** confirm current rules before class, and invite someone from the international student office if possible. If anyone in class is on an F-1 visa, give this segment 20 minutes and take 5 minutes each from the clinic and the teardown.
+**Instructor note:** confirm current rules before class, and invite someone from the international student office if possible. If anyone in class is on an F-1 visa, give this segment 20 minutes and make the counteroffer email homework.
 
 ## Negotiation Demo: Weak vs. Strong (10 min)
 
@@ -110,17 +121,17 @@ Each student (15 minutes each) negotiates their assigned offer letter. The instr
 
 The first four are what's [graded](../Assignments/Negotiation.md#grading).
 
-## Write Your Counteroffer Email (15 min)
+## Write Your Counteroffer Email (10 min)
 
 Many negotiations end up in writing. Draft an email you can adapt when a real offer arrives, based on your assigned letter.
 
-1. **Draft it yourself (8 min)**, in under 150 words:
+1. **Draft it yourself (6 min)**, in under 150 words:
    - Thank them, and name something specific you're excited about
    - Make one main ask, with a number or specific term and a reason
    - Add one backup ask
    - Close with a next step
-1. **Swap and review (5 min):** could the recruiter forward this to a hiring manager and get a yes? Cut any apologies.
-1. **Save it (2 min)** somewhere you'll find it, such as next to your job search tracker.
+1. **Swap and review (3 min):** could the recruiter forward this to a hiring manager and get a yes? Cut any apologies.
+1. **Save it (1 min)** somewhere you'll find it, such as next to your job search tracker.
 
 You can ask an AI tool to critique your draft afterward. Leave out personal details and, with a real offer, anything confidential.
 

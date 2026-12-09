@@ -185,6 +185,7 @@ All guides live in the [Resources](Resources/) folder:
 - [Behavioral Interview Guide](Resources/Behavioral_Interview_Guide.md) — STAR method, story bank template, question bank
 - [Salary Negotiation Guide](Resources/Salary_Negotiation_Guide.md) — compensation, equity, scripts, and work authorization
 - [Mock Offer Letters](Resources/Mock_Offer_Letters.md) — practice offers for the Session 13 negotiation role-plays
+- [Hoardly Ledger](Resources/Hoardly_Ledger.zip) — practice codebase for the Session 14 scavenger hunt
 - [Free Deployment Options](Resources/Deployment_Guide.md) — getting your project live at no cost
 
 ## Glossary

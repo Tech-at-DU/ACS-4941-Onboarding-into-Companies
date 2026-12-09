@@ -9,3 +9,4 @@ node_modules/
 __pycache__/
 .pytest_cache/
 Resources/Debugging_Lab/dashboard/dashboard.db
+Resources/Hoardly_Ledger/hoardly.db
